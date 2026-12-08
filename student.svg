@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280" role="img" aria-labelledby="title">
+  <title id="title">Студентка за ноутбуком рядом с книгами</title>
+  <rect width="520" height="280" fill="#eef3fb"/>
+  <rect x="30" y="215" width="460" height="15" rx="4" fill="#816a58"/>
+  <rect x="75" y="165" width="80" height="50" fill="#4d76b8"/>
+  <rect x="80" y="155" width="80" height="10" fill="#f2bd66"/>
+  <circle cx="300" cy="92" r="34" fill="#e9b898"/>
+  <path d="M266 83 Q267 40 300 48 Q336 45 336 87 L328 73 Q301 82 275 70 Z" fill="#493a37"/>
+  <path d="M250 214 Q255 125 300 125 Q345 125 350 214 Z" fill="#6b92cf"/>
+  <rect x="218" y="150" width="155" height="62" rx="5" fill="#526784"/>
+  <circle cx="295" cy="179" r="8" fill="#dce6f5"/>
+  <rect x="205" y="210" width="180" height="5" rx="2" fill="#3e5069"/>
+</svg>

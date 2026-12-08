@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Написать Диане Ушковой, студентке ВШЭ">
+  <title>Написать Диане — Я студент ВШЭ</title>
+  <link rel="icon" href="student.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <div>
+    <p>Диана Ушкова <span>· ВШЭ</span></p>
+    <nav aria-label="Навигация по сайту">
+      <a href="index.html">Обо мне</a>
+      <a href="index.html#schedule">Расписание</a>
+      <a href="feedback.html" aria-current="page">Написать мне</a>
+    </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p>ОБРАТНАЯ СВЯЗЬ</p>
+      <h1>Напишите мне</h1>
+      <p>Есть вопрос о моей учёбе на прикладной математике? Заполните форму ниже.</p>
+      <form action="feedback.html" method="get">
+        <fieldset>
+          <legend>Ваши данные</legend>
+          <p><label for="name">Имя:</label><br><input type="text" id="name" name="name" required></p>
+          <p><label for="email">Электронная почта:</label><br><input type="email" id="email" name="email" required></p>
+          <p><label for="city">Город:</label><br><input list="cities" id="city" name="city"></p>
+          <datalist id="cities"><option value="Москва"></option><option value="Санкт-Петербург"></option></datalist>
+          <p><label for="date">Дата обращения:</label><br><input type="date" id="date" name="date"></p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ваше сообщение</legend>
+          <p><label for="topic">Тема вопроса:</label><br>
+            <select id="topic" name="topic">
+              <optgroup label="Учебные вопросы">
+                <option value="study">Учёба</option>
+                <option value="projects">Проекты</option>
+              </optgroup>
+              <optgroup label="Остальное">
+                <option value="other">Другое</option>
+              </optgroup>
+            </select>
+          </p>
+          <p>Как вам удобнее получить ответ?</p>
+          <p><label><input type="radio" name="reply" value="email" checked> По электронной почте</label><br>
+             <label><input type="radio" name="reply" value="none"> Ответ не нужен</label></p>
+          <p><label for="message">Сообщение:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" required></textarea></p>
+          <p><label><input type="checkbox" name="agree" required> Я проверил(а) введённые данные</label></p>
+        </fieldset>
+
+        <p><button type="submit">Отправить</button> <button type="reset">Очистить</button></p>
+        <p><output name="status">Сообщения не отправляются на сервер.</output></p>
+      </form>
+    </section>
+    <aside>
+      <h2>Немного обо мне</h2>
+      <p>Я Диана Ушкова, студентка 4 курса ВШЭ, группа БПМ233. На <a href="index.html">главной странице</a> есть мой рассказ об учёбе и расписание.</p>
+      <figure>
+        <img src="student.svg" usemap="#student-map" width="260" height="140" alt="Студентка за ноутбуком рядом с книгами">
+        <figcaption>Нажмите на книги, чтобы вернуться к главной странице.</figcaption>
+      </figure>
+      <map name="student-map"><area shape="rect" coords="38,78,80,108" href="index.html" alt="Вернуться к рассказу об учёбе"></map>
+    </aside>
+  </main>
+
+  <footer>
+    <div>
+    <hr>
+    <p>Ушкова Диана · БПМ233 · Прикладная математика · ВШЭ</p>
+    </div>
+  </footer>
+</body>
+</html>

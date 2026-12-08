@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Диана Ушкова — студентка 4 курса прикладной математики ВШЭ">
+  <base href="index.html">
+  <title>Диана Ушкова — Я студент ВШЭ</title>
+  <link rel="icon" href="student.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <div>
+    <p>Диана Ушкова <span>· ВШЭ</span></p>
+    <nav aria-label="Навигация по сайту">
+      <a href="index.html" aria-current="page">Обо мне</a>
+      <a href="#schedule">Расписание</a>
+      <a href="feedback.html">Написать мне</a>
+    </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div>
+        <p>4 КУРС · ГРУППА БПМ233</p>
+        <h1>Я — студент ВШЭ</h1>
+        <p>Привет! Меня зовут <strong>Ушкова Диана</strong>. Я учусь на направлении <em>«Прикладная математика»</em> в Высшей школе экономики.</p>
+        <p>Здесь я рассказываю немного о себе и показываю, как выглядит моя учебная неделя.</p>
+        <a href="feedback.html">Написать мне</a>
+      </div>
+      <figure>
+        <picture>
+          <source srcset="diana-photo.png" type="image/png">
+          <img src="diana-photo.png" alt="Диана с собакой на прогулке" width="420" height="400">
+        </picture>
+        <figcaption>Я на прогулке с собакой.</figcaption>
+      </figure>
+    </section>
+
+    <article>
+      <h2>Учёба на прикладной математике</h2>
+      <p>На четвёртом курсе в моём расписании есть дисциплины, связанные с математикой и программированием. Обычно за день нужно успеть на несколько пар, а после занятий остаются задания и проекты.</p>
+      <div>
+        <div>
+          <h3>Что мне интересно</h3>
+          <ul><li>математические модели и методы;</li><li>программирование;</li><li>применение теории на практике.</li></ul>
+        </div>
+        <div>
+          <h3>Как проходит день</h3>
+          <ol><li>Смотрю расписание и готовлюсь к парам.</li><li>Посещаю лекции и семинары.</li><li>Разбираю задания и конспекты.</li></ol>
+          <p>Короткая схема моего дня:</p>
+          <canvas id="day" width="260" height="55">Учёба → практика → отдых</canvas>
+          <noscript><p>Учёба → практика → отдых.</p></noscript>
+        </div>
+      </div>
+      <details>
+        <summary>Как я работаю над задачей</summary>
+        <h4>Сначала читаю условие</h4><p>Важно понять, что требуется найти.</p>
+        <h5>Потом решаю</h5><p>Использую конспект и проверяю расчёты.</p>
+        <h6>В конце проверяю ответ</h6><p>Сравниваю результат с условием.</p>
+      </details>
+      <div><p>Моя группа — <span>БПМ233</span>, курс — <data value="4">четвёртый</data>.</p></div>
+      <dl><dt>Лекция</dt><dd>Знакомство с новой темой.</dd><dt>Семинар</dt><dd>Разбор задач и обсуждение решений.</dd></dl>
+      <p>Иллюстрация к моей учёбе:</p>
+      <object data="student.svg" type="image/svg+xml" width="260" height="140">
+        <param name="title" value="Студентка за ноутбуком">
+        <embed src="student.svg" type="image/svg+xml" width="260" height="140">
+      </object>
+    </article>
+
+    <section id="schedule">
+      <h2>Мои пары 1–7 декабря</h2>
+      <div><table border="1" cellpadding="6">
+        <caption>Лекции, семинары и практические занятия</caption>
+        <colgroup><col><col><col><col></colgroup>
+        <thead><tr><th scope="col">День</th><th scope="col">Время</th><th scope="col">Предмет и формат</th><th scope="col">Ауд.</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" rowspan="4">Вт, <time datetime="2026-12-01">1 декабря</time></th><td>09:30–10:50</td><td>Теория управления · лекция</td><td>413</td></tr>
+          <tr><td>13:00–14:20</td><td>Теория управления · семинар</td><td>405</td></tr>
+          <tr><td>16:20–17:40</td><td>Веб-программирование · лекция</td><td>312</td></tr>
+          <tr><td>18:10–19:30</td><td>Веб-программирование · семинар</td><td>312</td></tr>
+          <tr><th scope="row" rowspan="2">Ср, <time datetime="2026-12-02">2 декабря</time></th><td>13:00–14:20</td><td>Веб-программирование · лекция</td><td>305</td></tr>
+          <tr><td>14:40–16:00</td><td>Веб-программирование · семинар</td><td>205</td></tr>
+          <tr><th scope="row" rowspan="5">Чт, <time datetime="2026-12-03">3 декабря</time></th><td>09:30–10:50</td><td>Введение в суперкомпьютерное моделирование · лекция</td><td>413</td></tr>
+          <tr><td>11:10–12:30</td><td>Численные методы (англ.) · лекция</td><td>413</td></tr>
+          <tr><td>13:00–14:20</td><td>Прикладные стохастические модели · практика</td><td>310</td></tr>
+          <tr><td>14:40–16:00</td><td>Прикладные стохастические модели · лекция</td><td>413</td></tr>
+          <tr><td>16:20–17:40</td><td>Численные методы (англ.) · семинар</td><td>405</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Итого</th><td colspan="3">11 пар за три дня</td></tr></tfoot>
+      </table></div>
+      <p>Для напоминания о начале пары я добавила короткий звуковой сигнал:</p>
+      <audio controls><source src="signal.wav" type="audio/wav">Ваш браузер не воспроизводит звук.</audio>
+    </section>
+
+    <aside>
+      <h2>Между занятиями</h2>
+      <p>Когда в расписании четыре или пять пар, особенно важно распределять время. <mark>Я стараюсь делать задания постепенно</mark> и не откладывать всё на вечер. Если хотите что-то спросить, переходите на <a href="feedback.html">страницу обратной связи</a>.</p>
+      <p>На длинной перемене можно немного отвлечься. Например, посмотреть короткое видео с цветами:</p>
+      <video controls width="260" poster="student.svg">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        <track kind="captions" src="break.vtt" srclang="ru" label="Русские субтитры" default>
+        Ваш браузер не воспроизводит видео.
+      </video>
+      <p><button type="button" id="open-note">Моя заметка об учёбе</button></p>
+      <dialog id="study-note">
+        <p>Если регулярно разбирать материал после пар, готовиться к следующей неделе проще.</p>
+        <button type="button" id="close-note">Закрыть</button>
+      </dialog>
+    </aside>
+  </main>
+
+  <footer>
+    <div>
+    <hr>
+    <p>Ушкова Диана · БПМ233 · Прикладная математика · ВШЭ</p>
+    </div>
+  </footer>
+  <script>
+    const canvas = document.getElementById('day');
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#eaf2ff';
+    ctx.fillRect(0, 0, 260, 55);
+    ctx.fillStyle = '#17376d';
+    ctx.font = '16px Arial';
+    ctx.fillText('Учёба → практика → отдых', 14, 33);
+    const note = document.getElementById('study-note');
+    document.getElementById('open-note').addEventListener('click', () => note.showModal());
+    document.getElementById('close-note').addEventListener('click', () => note.close());
+  </script>
+</body>
+</html>
