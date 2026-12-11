@@ -6,12 +6,18 @@
   <meta name="description" content="Написать Диане Ушковой, студентке ВШЭ">
   <title>Написать Диане — Я студент ВШЭ</title>
   <link rel="icon" href="student.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .feedback-page .form-intro { max-width: 42rem; }
+    .feedback-page output { color: #67778f; }
+    .feedback-page .form-card { border-top: 4px solid #6e9bd7; }
+  </style>
 </head>
-<body>
-  <header>
-    <div>
-    <p>Диана Ушкова <span>· ВШЭ</span></p>
-    <nav aria-label="Навигация по сайту">
+<body class="feedback-page" id="top">
+  <header class="site-header">
+    <div class="header-row">
+    <p class="site-name">Диана Ушкова <span>· HSE</span></p>
+    <nav class="main-nav" aria-label="Навигация по сайту">
       <a href="index.html">Обо мне</a>
       <a href="index.html#schedule">Расписание</a>
       <a href="feedback.html" aria-current="page">Написать мне</a>
@@ -19,12 +25,12 @@
     </div>
   </header>
 
-  <main>
-    <section>
-      <p>ОБРАТНАЯ СВЯЗЬ</p>
-      <h1>Напишите мне</h1>
-      <p>Есть вопрос о моей учёбе на прикладной математике? Заполните форму ниже.</p>
-      <form action="feedback.html" method="get">
+  <main class="page feedback-layout">
+    <section class="card form-card">
+      <p class="eyebrow" style="letter-spacing: 0.15em;">ОБРАТНАЯ СВЯЗЬ</p>
+      <h1 style="margin-bottom: 0.5rem;">Напишите мне</h1>
+      <p class="form-intro">Есть вопрос о моей учёбе на прикладной математике? Заполните форму ниже.</p>
+      <form class="feedback-form" action="feedback.html" method="get">
         <fieldset>
           <legend>Ваши данные</legend>
           <p><label for="name">Имя:</label><br><input type="text" id="name" name="name" required></p>
@@ -59,10 +65,10 @@
         <p><output name="status">Сообщения не отправляются на сервер.</output></p>
       </form>
     </section>
-    <aside>
+    <aside class="card profile-aside">
       <h2>Немного обо мне</h2>
       <p>Я Диана Ушкова, студентка 4 курса ВШЭ, группа БПМ233. На <a href="index.html">главной странице</a> есть мой рассказ об учёбе и расписание.</p>
-      <figure>
+      <figure class="student-illustration">
         <img src="student.svg" usemap="#student-map" width="260" height="140" alt="Студентка за ноутбуком рядом с книгами">
         <figcaption>Нажмите на книги, чтобы вернуться к главной странице.</figcaption>
       </figure>
@@ -70,8 +76,9 @@
     </aside>
   </main>
 
-  <footer>
-    <div>
+  <a class="back-to-top" href="#top"><span aria-hidden="true">↑</span><span class="sr-only">Наверх страницы</span></a>
+  <footer class="site-footer">
+    <div class="page">
     <hr>
     <p>Ушкова Диана · БПМ233 · Прикладная математика · ВШЭ</p>
     </div>
